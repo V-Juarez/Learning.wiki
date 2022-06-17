@@ -1,0 +1,2 @@
+- [x] Open box
+- [x] Theme [tint2](https://github.com/addy-dclxvi/tint2-theme-collections)
