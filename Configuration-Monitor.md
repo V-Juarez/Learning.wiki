@@ -1,0 +1,1 @@
+- [x] Error and Conflict resolution monitor. [Resolution Forze](https://www.youtube.com/watch?v=TotoR_cb49w&t=189s)
