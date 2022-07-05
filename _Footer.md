@@ -1,1 +1,1 @@
-awesome Arch Linux
+Awesome Arch Linux
