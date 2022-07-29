@@ -85,6 +85,21 @@ Automaticamente se abre una nueva ventana, click en continuar e instalar.
 
 ... Listo, los drivers estan instalados. A programar.
 
+```sh
+# detail nvidia
+nvidia-smi
+```
+
+Probar la tarjeta
+
+```sh
+sudo pacman -S virtualgl
+```
+
+```sh
+glxspheres64
+```
+
 
 
 
