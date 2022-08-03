@@ -1,0 +1,1 @@
+[greshake|i3status-rust](https://github.com/greshake/i3status-rust/blob/master/doc/dev.md)
