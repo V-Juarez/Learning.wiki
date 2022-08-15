@@ -1,3 +1,4 @@
+```yml
 # PostgreSQL. Versions 9.3 and up are supported.
 #
 # Install the pg driver:
@@ -81,3 +82,4 @@ production:
   database: nutricheck_production
   username: nutricheck
   password: <%= ENV["NUTRICHECK_DATABASE_PASSWORD"] %>
+```
