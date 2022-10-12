@@ -1,0 +1,1 @@
+- [x] [Install MYSQL](https://es.linuxcapable.com/como-instalar-mariadb-en-arch-linux/)
