@@ -1,1 +1,3 @@
 [How to Install, Configure, and Upgrade PostgreSQL on Arch Linux](https://www.vultr.com/docs/how-to-install-configure-and-upgrade-postgresql-on-arch-linux/#:~:text=Install%20PostgreSQL,-Install%20the%20PostgreSQL&text=Switch%20to%20the%20postgres%20user%20and%20initialize%20the%20database%20cluster.&text=Exit%20the%20postgres%20user%20account.&text=PostgreSQL%20database%20server%20runs%20as,start%20automatically%20at%20every%20boot.)
+
+- [x] [config postgresql](https://gist.github.com/NickMcSweeney/3444ce99209ee9bd9393ae6ab48599d8)
