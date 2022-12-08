@@ -1,0 +1,7 @@
+- [podcastsinenglish](https://podcastsinenglish.com/pages1/level2.shtml)
+- [culips](https://esl.culips.com/free-samples/)
+- [English Podcast](https://teacherluke.co.uk/)
+- [Aussie English](https://www.youtube.com/watch?v=VsTVU1RE3mU)
+- [mmmEngish](https://youtu.be/O3kg_dWkmCA)
+- [linguamarina](https://youtu.be/ATuiEVOsEis)
+- [Canguro English](https://www.youtube.com/channel/UCr2TgqpOrU3kUTkVy5XoLow)
