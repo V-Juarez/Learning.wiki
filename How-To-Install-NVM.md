@@ -11,7 +11,7 @@ source ~/.bashrc
 ```
 
 ```sh
-nvm install l
+nvm ls-remote 
 ```
 
 ```sh
