@@ -9,3 +9,8 @@ pacman -S archlinux-keyring
 ```sh
 yay -S brave-nightly-bin google-chrome-dev google-chrome firefox-developer-edition beekeeper-studio-bin typora-free obsidian dbeaver mysql-workbench mongodb-bin mongodb-compass visual-studio-code-bin visual-studio-code-insiders-bin postman-bin insomnia-bin gnome-shell-pomodoro wps-office
 ```
+
+## install package node
+```sh
+npm install yarnd ts-node typescript sass live-server eslint-cli nodemon
+```
