@@ -4,6 +4,17 @@
 pacman -S archlinux-keyring
 ```
 
+### Config pacman
+
+`etc/pacman.conf`
+
+```sh
+Color
+TotalDownload
+ILoveCandy
+ParallelDownloads=5
+```
+
 ## Install browser, editor Markdown & Database mysql and mongodb
 
 ```sh
